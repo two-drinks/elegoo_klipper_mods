@@ -27,6 +27,7 @@
 - alternatively, restart the printer host from fluidd
 
 # Probe
+`./klippy/extras/probe.py`
 
 The edits made to the probe module primarily just re-enable the use of `probe_calibrate` and the `[probe] z_offset` setting.
 
