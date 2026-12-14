@@ -1,3 +1,7 @@
+> [!CAUTION] 
+> I have only tested any modifications in this repo on a ribbon cable model Neptune 4 Pro and cannot say for sure if they apply to other printer models.
+> Even on that specific model I cannot make any guarantees.  Use at your own discretion, your mileage may vary.
+
 # General  
 
 1. Connect to printer over ssh/sftp to back up existing files in case of errors
@@ -35,3 +39,7 @@ PROBE_INFO KEYS=z_offset,version
 ```
 
 The same data printed by this function can be accessed in a macro via `printer.probe` or, for instance, `printer.probe.z_offset`
+
+> [!CAUTION]
+> When using the modified module and `probe_calibrate`, I reccomend setting the "touchscreen z offset" to zero.
+> Using a saved "touchscreen z offset", which automatically sets the gcode z offset, along with a `[probe] z_offset` might lead to a compounding z offset effect which might cause the nozzle to damage the bed.
